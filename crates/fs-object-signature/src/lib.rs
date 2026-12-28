@@ -6,6 +6,9 @@
 //! word, the issuer (a fingerprint or key id) and the creation time. The facts are HINTS as received: the kind neither verifies them
 //! nor judges them (that is the verdict of the operator against a public key). The kind checks only bounds and the shape of the words.
 //!
+//! The issuer and the creation time are UNAUTHENTICATED hints: nothing in the object binds a signature to a key. That binding is
+//! the verdict of the operator against a public key, by design.
+//!
 //! The text form is one line: `<standard> <hash|-> <issuer|-> <created|-> <base64 bytes>`, a dash meaning "not given".
 //! Identity of a value is the standard word and the signature bytes (the same signature armored twice is one signature).
 //!
