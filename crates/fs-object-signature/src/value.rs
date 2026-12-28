@@ -13,6 +13,9 @@ use crate::SignatureProblem;
 pub const MAX_SIGNATURE_BYTES: usize = 16 * 1024;
 
 /// A signature of some standard.
+///
+/// The hash word, the issuer and the creation time are CLAIMS as the caller gave them (a format package reads them from the bytes, nothing
+/// here checks that): they are not part of the identity and must never be shown as "signed by" before a verification against a public key.
 #[derive(Clone, Debug)]
 pub struct Signature {
     standard: String,
