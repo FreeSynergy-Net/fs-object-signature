@@ -1,0 +1,17 @@
+[package]
+name = "fs-object-signature"
+description = "FreeSynergy: the signature as a value kind of the object contract: a standard word, the signature bytes as received and the facts the format hands over (hash, issuer, creation time), checked for bounds and shape only"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish = ["freesynergy"]
+keywords = ["signature", "detached-signature", "object"]
+categories = ["cryptography", "parser-implementations"]
+
+[dependencies]
+base64 = "0.22"
+# The object contract: the kind implements `Kind`, the contract makes the object. The only FreeSynergy crate a value kind needs.
+fs-object = { version = "0.9.0", registry = "freesynergy" }
