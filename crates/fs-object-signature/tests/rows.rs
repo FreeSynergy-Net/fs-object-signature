@@ -1,6 +1,6 @@
 //! Accept and refuse rows of the signature and its one-line text form.
 
-use fs_object::{Object, ObjectId};
+use fs_core_objects::{Object, ObjectId};
 use fs_object_signature::{Signature, SignatureKind, SignatureProblem};
 
 const ISSUER: &str = "16A4A3EE563AEF51FCF0C55DED7B57C4A1904342";
